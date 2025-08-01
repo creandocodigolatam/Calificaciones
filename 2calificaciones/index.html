@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gestor de Calificaciones por Curso</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Gestor de Calificaciones</h1>
+
+    <div class="select-container">
+      <label for="cursoSelect">Selecciona un curso:</label>
+      <select id="cursoSelect" onchange="mostrarAlumnos()">
+        <!-- Cursos se cargarán dinámicamente -->
+      </select>
+    </div>
+
+    <div id="alumnosContainer"></div>
+
+    <button onclick="procesarCalificaciones()">Calcular Resultados</button>
+
+    <div id="resultados"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
